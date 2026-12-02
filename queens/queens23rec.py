@@ -1,5 +1,7 @@
 #!/usr/bin/env python
 # solving queens problem for board of SIZE
+# queens-23rec.py recursive version
+# Mikhail (myke) Kolodin, 2026-03-03, 2.4.1
 
 SIZE = 4
 
